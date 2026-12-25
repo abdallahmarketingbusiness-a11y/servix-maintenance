@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servix — صيانة مؤقتة</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --bg:#0C0A20; --card:#151232; --txt:#F2F0FF; --muted:#A9A3D0; --brand:#7C5CFF; --accent:#22D3EE; }
+  * { box-sizing:border-box; }
+  html,body { height:100%; margin:0; }
+  body {
+    background: radial-gradient(900px 500px at 50% -10%, #241a5c 0%, var(--bg) 60%);
+    color:var(--txt);
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    display:flex; align-items:center; justify-content:center; padding:24px;
+  }
+  .card {
+    width:100%; max-width:560px; text-align:center;
+    background:rgba(21,18,50,.85); border:1px solid rgba(124,92,255,.28);
+    border-radius:22px; padding:38px 26px 34px;
+    box-shadow:0 24px 60px rgba(0,0,0,.45);
+  }
+  img.logo { width:92px; height:auto; display:block; margin:0 auto 18px; }
+  h1 { font-size:26px; margin:0 0 12px; letter-spacing:.2px; }
+  p { color:var(--muted); line-height:1.85; margin:0 0 10px; font-size:16px; }
+  .badge {
+    display:inline-block; margin-bottom:20px; padding:6px 14px; border-radius:999px;
+    background:rgba(34,211,238,.12); color:var(--accent); font-size:13px; font-weight:600;
+  }
+  .phone {
+    display:inline-flex; align-items:center; gap:10px; margin-top:18px;
+    padding:14px 22px; border-radius:14px; text-decoration:none; font-weight:700; font-size:18px;
+    color:#fff; background:linear-gradient(135deg,var(--brand),#5B3BE0);
+    box-shadow:0 10px 24px rgba(124,92,255,.35);
+  }
+  .phone span { font-weight:400; font-size:14px; opacity:.9; }
+  .foot { margin-top:22px; font-size:12px; color:#6F6A94; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo" src="./logo.png" alt="Servix">
+    <div class="badge">صيانة مؤقتة</div>
+    <h1>الموقع تحت الصيانة</h1>
+    <p>بنعمل تحديث سريع للمنصة وهنرجع خلال وقت قصير إن شاء الله.</p>
+    <p>لو محتاج تكلمنا في أي حاجة، الرقم موجود تحت.</p>
+    <a class="phone" href="tel:+201508231930">01508231930 <span>اتصل بينا</span></a>
+    <div class="foot">Servix — نظام تشغيل المطاعم والكافيهات</div>
+  </main>
+</body>
+</html>
